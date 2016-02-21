@@ -1,4 +1,4 @@
-![Reis](Reis/assets/Reis-logo-small.png)  
+![Reis](https://github.com/marcelomesmo/Reis/blob/master/Reis/assets/Reis-logo-small.png)
 
 1. [What is Reis?](#what-is-reis)
 2. [Installing](#installing)
@@ -16,6 +16,8 @@ Download the latest version here:
 Or clone repository and add to your project.
 
 ## Visual Studio
+
+--UNDER CONSTRUCTION --
 
 Follow these steps:
 
