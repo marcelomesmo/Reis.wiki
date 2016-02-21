@@ -1,7 +1,7 @@
 ![Reis](Reis/assets/Reis-logo-small.png)  
 
-1. What is Reis?
-2. Installing
+1. [[What is Reis?|# What is Reis?]]
+2. [[Installing|# Installing]]
 
 # What is Reis?
 
