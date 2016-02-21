@@ -1,3 +1,6 @@
 * [Home](https://github.com/marcelomesmo/Reis/wiki)
 * [Installing](https://github.com/marcelomesmo/Reis/wiki#installing)
 * [How to Use](https://github.com/marcelomesmo/Reis/wiki/How-to-Use)
+ * [Window](https://github.com/marcelomesmo/Reis/wiki/How-to-Use#window)
+ * [GameState](https://github.com/marcelomesmo/Reis/wiki/How-to-Use#gamestates)
+ * [Input](https://github.com/marcelomesmo/Reis/wiki/How-to-Use#input)
