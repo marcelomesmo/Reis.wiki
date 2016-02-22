@@ -6,6 +6,14 @@ Full guide and examples.
 
 (image)
 
+### Graphics: Shapes
+
+(image)
+
+### Graphics: Text
+
+(image)
+
 ## GameStates
 
 ### Changing GameStates/Scenes
