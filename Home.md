@@ -64,19 +64,31 @@ Next we're going to tell Visual Studio to search for library files in the librar
 
 This is important: most compilers still compile 32bit binaries by default to maximize compatibility. We will be using the 32bit binaries for this tutorial set. It doesn't matter if you have a 64bit operating system, since we are compiling 32bit binaries we will be using the 32bit library.
 
-10. In order to compile code, we have to tell the Visual C++ to link against the libraries. Go under Linker in the Input menu, edit the additional dependencies.
+10. Path: **Configuration Properties** > **Linker** > **Input** > **Additional Dependencies**
+In order to compile code, we have to tell the Visual C++ to link against the libraries. 
+Go under Linker in the Input menu, edit the additional dependencies.
 
-(image)
+![Linker](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install9.png)
 
-11. Now paste
-    Reis.lib;
-into the Additional dependencies field and click OK.
-Now Visual Studio knows to link against the extension library. If you get a bunch of undefined reference error after compiling, it means you messed up this step.
-11. Now operating system needs to be able to find the dll files for the extension library while running.
+11. Now paste **Reis.lib;** into the Additional dependencies field and click OK.
+
+![Linker](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install10.png)
+
+Now Visual Studio knows to link against the extension library. 
+**Possible Error:** *Undefined reference error after compiling*.
+
+12. Path: **Configuration Properties** > **Linker** > **System** > **SubSystem**
+Under Linker in the System menu, set the subsystem.
+
+![SubSystem](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install11.png)
+
+You can set it to Windows if you don't want console output, and Console if you do want console output. For this tutorial set, errors will be printed on the console, so I recommend leaving it as a console application as you are still learning and prototyping. If you get an error about an entry point not being defined or unresolved external symbol _main it means you skipped this step.
+
+13. Now operating system needs to be able to find the .dll files for the extension library while running.
 
 Go find the lib folder you extracted from the extension library and copy all of the dll files and put them either your project's working directory (where the vcxproj file is at), or inside of the system directory. C:\WINDOWS\SYSTEM32 is the 32bit windows system directory and C:\Windows\SysWOW64 is the 64bit system directory of 32bit applications. I'm assuming we're making 32bit applications.
-12. Have fun.
+
+14. Have fun.
 
 
-
-Learn more about [How To Use]().
+Learn more about [How To Use](https://github.com/marcelomesmo/Reis/wiki/How-to-Use).
