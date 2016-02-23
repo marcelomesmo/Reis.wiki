@@ -15,33 +15,60 @@ Download the latest version here:
 
 Or clone repository and add to your project.
 
-## Visual Studio
+## Visual Studio 2013
 
 --UNDER CONSTRUCTION --
 
 Follow these steps:
 
-1. Extract Reis to your local directories.
-2. Open your project and go to project properties.
-(image)
-3. Now we have to tell Visual C++ to search for header files in the include folder. 
+1. Extract Reis to your local directories. Place it anywhere you'd like. You should preferably put it in a folder that you dedicate to holding all your development libraries for Visual Studio. 
+We will be using C:\vs_libs.
+
+2. Open Visual Studio and create a new Empty Project.
+
+![Create Project](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install1.png)
+
+3. Go to Project Properties.
+
+![Project Properties](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install2.png)
+
+4. Path: **Configuration Properties** > **VC++ Directories** > **Include Directories**
+Now we have to tell Visual Studio to search for header files in the include folder. 
 Under Configuration Properties in the VC++ Directories menu, select the Include Directories field, click the tiny down arrow button, and click edit.
-(image)
-4. Click the folder icon, and then click the button that pops up.
-(image)
-5. Now find the folders you extracted and select the include folder and click OK.
-(image)
-Now Visual Studio knows where to find the header files. If you get an error that the compiler can't find Reis.h, it means you messed up this step.
-6. Next we're going to tell Visual C++ to search for library files in the library folder we just extracted. Select the Library Directories field, click the tiny down arrow button, and click edit.
-(image)
-7. Click the folder icon, and then click the button that pops up.
-(image)
-8. Now go find the lib folder you extracted.
-(image)
+
+![Include Headers](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install3.png)
+
+5. Click the folder icon, and then click the button that pops up.
+
+![Add folder](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install4.png)
+
+6. Now find the folders you extracted and select the include folder and click OK.
+
+![Add folder](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install5.png)
+
+Now Visual Studio knows where to find the header files. 
+If you get an error that the compiler can't find Reis.h, it means you messed up this step.
+
+7. Path: **Configuration Properties** > **VC++ Directories** > **Library Directories**
+Next we're going to tell Visual Studio to search for library files in the library folder we just extracted. Select the Library Directories field, and again go for the tiny down arrow button and then click edit.
+
+![Include Lib](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install6.png)
+
+8. Click the folder icon, and then click the button that pops up.
+
+![Add folder](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install7.png)
+
+9. Now go find the lib folder you extracted.
+
+![Add folder](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/install8.png)
+
 This is important: most compilers still compile 32bit binaries by default to maximize compatibility. We will be using the 32bit binaries for this tutorial set. It doesn't matter if you have a 64bit operating system, since we are compiling 32bit binaries we will be using the 32bit library.
-9. In order to compile code, we have to tell the Visual C++ to link against the libraries. Go under Linker in the Input menu, edit the additional dependencies.
+
+10. In order to compile code, we have to tell the Visual C++ to link against the libraries. Go under Linker in the Input menu, edit the additional dependencies.
+
 (image)
-10. Now paste
+
+11. Now paste
     Reis.lib;
 into the Additional dependencies field and click OK.
 Now Visual Studio knows to link against the extension library. If you get a bunch of undefined reference error after compiling, it means you messed up this step.
