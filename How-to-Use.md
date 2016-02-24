@@ -1,8 +1,8 @@
 Full guide and examples.
 
-## Window
+## Game
 
-### Creating a Window
+### Creating a Game
 
 (image)
 
@@ -14,9 +14,9 @@ Full guide and examples.
 
 (image)
 
-## GameStates
+## Scenes
 
-### Changing GameStates/Scenes
+### Changing Game States/Scenes
 
 (image)
 
