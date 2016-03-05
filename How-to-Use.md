@@ -21,7 +21,7 @@ Full guide and examples.
     >In your game, Scenes will work like game states.  
 These states will tell you where you are in your game: loading screen, menu, first stage, last stage, etc.  
 You will be switching states over the course of the game.  
-We will get back to that at [Chapter 2: Scene](#scenes).  
+We will get back to that in the [next section](#creating-a-scene).  
 
 4. Start your Game.
 
@@ -30,21 +30,54 @@ We will get back to that at [Chapter 2: Scene](#scenes).
     >When you quit your game (by any means), the application will finish and send you straight to game.**end**().  
 This method will clean up any remaining Scenes and terminate SDL.
 
-## Scenes
+### Creating a Scene
 
 Add explanation here.
 
-### Creating a Scene
+A Game works much like a Theater: it contains a bunch of Scenes where the action rolls, the characters develop and the history is told, and we keep on changing those scenes until the grand finale.  
+  
+In Digital Games, we usually have a set of common scenes: a loading screen, a splash screen (to display our company logo), a menu screen (to select our options and start our gameplay), a pause screen, etc etc. Between those, we add a lot of stage screens, cinematics, character menus and many others.  
+They are pretty much important you know. They run around everything.  
 
-1. Create class
+    ![Game is like a Theater](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/scene1.png)  
 
-2. Add to main .cpp file.
+Scenes make your game flow. They work like a state machine: you move from one state to another based on a condition that makes the transition between the scenes.  
+
+    ![State Machine](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/scene2.png)
+  
+Let's starting learning how to make a Game Scene:
+
+1. First things first. Create a new class. Here we'll call it **IntroScene**.
+
+    >We will be creating a .h and .cpp file for every class, unless told otherwise. It is a good practice in C++ to put all our *definitions* inside the .h file and all our *implementations* inside the .cpp file.
+
+    ![Creating a new Scene](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/scene3.png)
+
+Our IntroScene class will be a *Scene*. If you are not familiar with inheritance, check: [C++ Inheritance](http://www.cplusplus.com/doc/tutorial/inheritance/).
+
+    >Some points:
+It is also a good practice in C++ to keep track of our #ifndef - #endif and #define, this is a preprocessor technique to prevent a header file for being included multiple times.
+Don't forget to include <Reis.h>. We need it to locate our Scene class.  
+
+2. Now we need to add all unimplemented methods inherited from Scene.
+
+
+
+3. 
+
+4. 
+
+5. Finally, go back to our main class file and add our Scene to the game.  
+
+
 
 ### Changing Game States/Scenes
-
+  
 (image)
 
 ### Using Transitions
+
+Imagine that moment when the lights turn off, the actors move out, the curtain is down and the background is changed. That, my friend, is a Scene transition.
 
 (image)
 
