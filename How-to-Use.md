@@ -59,13 +59,32 @@ Our IntroScene class will be a *Scene*. If you are not familiar with inheritance
 It is also a good practice in C++ to keep track of our #ifndef - #endif and #define, this is a preprocessor technique to prevent a header file for being included multiple times.
 Don't forget to include <Reis.h>. We need it to locate our Scene class.  
 
-2. Now we need to add all unimplemented methods inherited from Scene.
+2. Now we need to make ourselves a skeleton Scene.
 
+    ![Creating a new Scene](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/scene4.png)
 
+I will be breaking this up for you.
 
-3. 
+3. First we add all the methods inherited from Scene.
 
-4. 
+    ![Creating a new Scene](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/scene5.png)
+
+    >All Scenes work like this:
+At beginning of the scene we call the *init* method, to start objects, variables, etc.
+We them *update* that scene every computer cycle.
+We *render* stuff on screen.
+We can of course, *pause* and *resume* our scene.
+And when we are done, we *end* our scene. Cleaning up everything we left behind.
+
+Notice that every scene must have a unique ID, we will set that on *getID*.
+
+4. We also need to create a singleton for our Scene.
+ 
+    ![Creating a new Scene](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/scene6.png)
+
+    ![Creating a new Scene](https://github.com/marcelomesmo/Reis/blob/master/wiki-imgs/scene7.png)
+
+Imagine that as our Scene object. That will be required for our Game to manipulate Scene transitions. You shouldn't be using it, so you can just ignore for now.
 
 5. Finally, go back to our main class file and add our Scene to the game.  
 
