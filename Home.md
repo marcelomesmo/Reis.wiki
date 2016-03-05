@@ -1,4 +1,4 @@
-![Reis](https://github.com/marcelomesmo/Reis/blob/master/Reis/assets/Reis-logo-small.png)
+![Reis](https://github.com/marcelomesmo/Reis/blob/master/Reis/assets/Reis-logo.png)
 
 1. [What is Reis?](#what-is-reis)
 2. [Install Guide](#install-guide)
