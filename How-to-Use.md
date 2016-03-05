@@ -6,14 +6,6 @@ Full guide and examples.
 
 (image)
 
-### Graphics: Shapes
-
-(image)
-
-### Graphics: Text
-
-(image)
-
 ## Scenes
 
 ### Changing Game States/Scenes
@@ -21,6 +13,16 @@ Full guide and examples.
 (image)
 
 ### Using Transitions
+
+(image)
+
+## Graphics
+
+### Graphics: Shapes
+
+(image)
+
+### Graphics: Text
 
 (image)
 
