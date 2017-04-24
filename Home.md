@@ -90,7 +90,7 @@ Path: **Configuration Properties** > **Linker** > **System** > **SubSystem**
 
     >Copy all .dll files from the /dlls folder and put them on your project working directory (where the vcxproj file is at).  
   
-  **Possible Error:** *Program error couldn't find [SDL2].dll files*.  
+  **Possible Error:** *Couldn't find [SDL2].dll files*.  
   
 14. Have fun.
 
